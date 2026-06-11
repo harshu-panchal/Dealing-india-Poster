@@ -11,4 +11,4 @@ export default defineConfig({
   optimizeDeps: {
     include: ['fabric'],
   },
-})
+});

@@ -19,6 +19,8 @@ import argparse
 import subprocess
 from pathlib import Path
 
+import utils.transport
+import utils.session
 AGENT_DIR = Path(".agent")
 PID_FILE = AGENT_DIR / "preview.pid"
 LOG_FILE = AGENT_DIR / "preview.log"
